@@ -15,3 +15,6 @@ Actual UI screenshot with fictional sample orders: https://packslip.arsdeveloper
 Case study: https://anastanveer.com/case-studies/packslip-shopify-slips-fulfillment/
 Guide: https://anastanveer.com/blog/how-to-print-packing-slips-shopify-free-app/
 Privacy: https://app.arsdeveloper.co.uk/legal/privacy
+
+## Order-document guide
+https://packslip.arsdeveloper.co.uk/guides/shopify-packing-slip-invoice-pick-list.html — packing slips, invoices and SKU pick lists; international setup considerations.

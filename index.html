@@ -1,117 +1,154 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- ===== Primary SEO ===== -->
-  <title>PackSlip — Free Shopify Packing Slips &amp; Fulfillment App</title>
-  <meta name="description" content="Free all-in-one Shopify app for packing slips, bulk fulfillment, branded order tracking and WhatsApp &amp; email alerts — 34 modules in one, install free." />
-  <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
-  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
-  <link rel="dns-prefetch" href="https://api.fontshare.com">
-  <meta name="keywords" content="shopify packing slip app, bulk fulfillment shopify, shopify order tracking app, branded tracking page, free shopify app, shopify fulfillment app, packing slip printer, csv order export shopify, whatsapp order notifications shopify" />
-  <meta name="author" content="ARS Developer" />
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <meta name="theme-color" content="#10b981" />
-  <link rel="canonical" href="https://packslip.arsdeveloper.co.uk/" />
-  <link rel="alternate" hreflang="en" href="https://packslip.arsdeveloper.co.uk/" />
-  <link rel="alternate" hreflang="x-default" href="https://packslip.arsdeveloper.co.uk/" />
-
-  <!-- ===== Favicon / icons ===== -->
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-  <link rel="manifest" href="/site.webmanifest" />
-
-  <!-- ===== Open Graph (Facebook / LinkedIn / WhatsApp) ===== -->
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="PackSlip" />
-  <meta property="og:title" content="PackSlip — Free Shopify Fulfillment, Tracking & Packing Slips" />
-  <meta property="og:description" content="One free Shopify app for packing slips, bulk fulfillment, branded order tracking, and WhatsApp & email alerts. 34 modules in one." />
-  <meta property="og:url" content="https://packslip.arsdeveloper.co.uk/" />
-  <meta property="og:image" content="https://packslip.arsdeveloper.co.uk/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="PackSlip — free all-in-one Shopify fulfillment app" />
-  <meta property="og:locale" content="en_US" />
-
-  <!-- ===== Twitter ===== -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="PackSlip — Free Shopify Fulfillment, Tracking & Packing Slips" />
-  <meta name="twitter:description" content="One free Shopify app for packing slips, bulk fulfillment, branded tracking, and WhatsApp & email alerts." />
-  <meta name="twitter:image" content="https://packslip.arsdeveloper.co.uk/og-image.png" />
-
-  <!-- ===== Structured data (JSON-LD) ===== -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://packslip.arsdeveloper.co.uk/#website",
-        "url": "https://packslip.arsdeveloper.co.uk/",
-        "name": "PackSlip",
-        "description": "Free all-in-one Shopify fulfillment app — packing slips, bulk fulfillment, branded tracking and alerts.",
-        "publisher": { "@id": "https://packslip.arsdeveloper.co.uk/#org" },
-        "inLanguage": "en"
-      },
-      {
-        "@type": "Organization",
-        "@id": "https://packslip.arsdeveloper.co.uk/#org",
-        "name": "ARS Developer",
-        "url": "https://arsdeveloper.co.uk",
-        "logo": "https://packslip.arsdeveloper.co.uk/apple-touch-icon.png"
-      },
-      {
-        "@type": "SoftwareApplication",
-        "name": "PackSlip",
-        "operatingSystem": "Shopify",
-        "applicationCategory": "BusinessApplication",
-        "description": "PackSlip is a free all-in-one Shopify app for packing slips, bulk fulfillment, branded order tracking, CSV/XLSX exports and WhatsApp & email notifications — 34 modules in one app.",
-        "url": "https://packslip.arsdeveloper.co.uk/",
-        "downloadUrl": "https://apps.shopify.com/packslip-dev",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "featureList": [
-          "Packing slips", "Bulk fulfillment", "Branded order tracking",
-          "WhatsApp & email alerts", "CSV / XLSX order exports", "Product reviews",
-          "Abandoned cart recovery", "Back-in-stock alerts"
-        ],
-        "publisher": { "@id": "https://packslip.arsdeveloper.co.uk/#org" }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          { "@type": "Question", "name": "Is PackSlip really free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. All 34 modules are completely free to install and use, with no hidden fees or locked features." } },
-          { "@type": "Question", "name": "Does PackSlip work with my Shopify theme?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. PackSlip runs inside your Shopify admin and its storefront features install on any theme in one click." } },
-          { "@type": "Question", "name": "Can I bulk-import tracking numbers?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Upload a CSV with order numbers and tracking numbers and PackSlip fulfills them in one click and notifies your customers." } },
-          { "@type": "Question", "name": "Is my data safe with PackSlip?", "acceptedAnswer": { "@type": "Answer", "text": "PackSlip only accesses the Shopify data it needs through the official API and never sells your data." } }
-        ]
-      },
-      {
-        "@type": "HowTo",
-        "name": "How to install and use PackSlip on Shopify",
-        "step": [
-          { "@type": "HowToStep", "name": "Install free", "text": "Add PackSlip from the Shopify App Store. No credit card or setup fee." },
-          { "@type": "HowToStep", "name": "Open the dashboard", "text": "All 34 modules unlock instantly inside your Shopify admin." },
-          { "@type": "HowToStep", "name": "Start fulfilling", "text": "Print packing slips, bulk-fulfill orders, track shipments and notify customers." }
-        ]
-      }
-    ]
-  }
-  </script>
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- ===== Primary SEO ===== -->
+<title>PackSlip: Slips &amp; Fulfillment — Free Core &amp; AI Pro</title>
+<meta content="Print Shopify packing slips and invoices, prepare SKU pick lists and review dispatch. Free Core with optional AI Pro at US$9.99/month." name="description"/>
+<link href="https://cdn.tailwindcss.com" rel="dns-prefetch"/>
+<link href="https://cdnjs.cloudflare.com" rel="dns-prefetch"/>
+<link href="https://api.fontshare.com" rel="dns-prefetch"/>
+<link as="image" fetchpriority="high" href="dispatch-sample.webp" rel="preload" type="image/webp"/>
+<meta content="shopify packing slip app, bulk fulfillment shopify, shopify order tracking app, branded tracking page, free shopify app, shopify fulfillment app, packing slip printer, csv order export shopify, whatsapp order notifications shopify" name="keywords"/>
+<meta content="ARS Developer" name="author"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
+<meta content="#10b981" name="theme-color"/>
+<meta content="PackSlip" name="application-name"/>
+<meta content="PackSlip" name="apple-mobile-web-app-title"/>
+<link href="https://packslip.arsdeveloper.co.uk/" rel="canonical"/>
+<link href="https://packslip.arsdeveloper.co.uk/" hreflang="en" rel="alternate"/>
+<link href="https://packslip.arsdeveloper.co.uk/" hreflang="x-default" rel="alternate"/>
+<!-- ===== Favicon / icons ===== -->
+<link href="/logo.png" rel="icon" type="image/png"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/logo.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<!-- ===== Open Graph (Facebook / LinkedIn / WhatsApp) ===== -->
+<meta content="website" property="og:type"/>
+<meta content="PackSlip" property="og:site_name"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="PackSlip: Slips &amp; Fulfillment — Free Core &amp; AI Pro" property="og:title"/>
+<meta content="Print Shopify packing slips and invoices, prepare SKU pick lists and review dispatch. Free Core with optional AI Pro at US$9.99/month." property="og:description"/>
+<meta content="https://packslip.arsdeveloper.co.uk/" property="og:url"/>
+<meta content="https://packslip.arsdeveloper.co.uk/dispatch-sample.webp" property="og:image"/>
+<meta content="Actual PackSlip sample dispatch workspace with fictional orders" property="og:image:alt"/>
+<!-- ===== Twitter ===== -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="PackSlip: Slips &amp; Fulfillment — Free Core &amp; AI Pro" name="twitter:title"/>
+<meta content="Print Shopify packing slips and invoices, prepare SKU pick lists and review dispatch. Free Core with optional AI Pro at US$9.99/month." name="twitter:description"/>
+<meta content="https://packslip.arsdeveloper.co.uk/dispatch-sample.webp" name="twitter:image"/>
+<!-- ===== Structured data (JSON-LD) ===== -->
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://packslip.arsdeveloper.co.uk/#website",
+      "url": "https://packslip.arsdeveloper.co.uk/",
+      "name": "PackSlip: Slips & Fulfillment",
+      "description": "Print Shopify packing slips and invoices, prepare SKU pick lists and review dispatch. Free Core with optional AI Pro at US$9.99/month."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://packslip.arsdeveloper.co.uk/#app",
+      "name": "PackSlip: Slips & Fulfillment",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Shopify",
+      "url": "https://packslip.arsdeveloper.co.uk/",
+      "installUrl": "https://apps.shopify.com/packslip-dev",
+      "screenshot": "https://packslip.arsdeveloper.co.uk/dispatch-sample.webp",
+      "description": "Print Shopify packing slips and invoices, prepare SKU pick lists and review dispatch. Free Core with optional AI Pro at US$9.99/month.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free Core",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://apps.shopify.com/packslip-dev"
+        },
+        {
+          "@type": "Offer",
+          "name": "Optional AI Pro",
+          "price": "9.99",
+          "priceCurrency": "USD",
+          "url": "https://apps.shopify.com/packslip-dev",
+          "description": "Monthly plan; eligible first subscriptions receive a 14-day trial. 100 AI credits per UTC calendar month; requests 1, uploads20. No automatic overages."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is every feature free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Free Core includes packing slips, invoices, exports, the packing queue, SKU pick lists and core verification. Advanced workflows and AI assistance are optional AI Pro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does AI Pro cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "US$9.99/month with a 14-day trial for eligible first subscriptions. Shopify presents the billing terms for approval."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the AI credit limits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "100 credits per UTC calendar month on AI Pro. AI requests and briefs use 1 credit; statement uploads use 20. There are no automatic overage charges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a ready queue or printed slip confirm shipment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Queue checks guide preparation and a PDF is a document. Your team reviews details and explicitly confirms fulfillment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are courier and warehouse accounts included?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Compatible carrier and ShipStation features require your own account, credentials and setup. Third-party charges may apply. Connectivity and actual tracking must be verified."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I review data access?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Review the Shopify listing and the app privacy policy before installing. Optional capabilities request permissions only when needed."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&amp;f[]=satoshi@400,500,700,900&amp;display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<style>
     :root{ --bg:#06080f; --b1:#10b981; --b2:#22d3ee; --b3:#8b5cf6; }
     *{ margin:0; padding:0; box-sizing:border-box; }
     html,body{ background:var(--bg); color:#e6edf6; font-family:'Satoshi','Plus Jakarta Sans',sans-serif; overflow-x:hidden; }
+    /* Lenis required overrides — without these scrolling breaks */
+    html.lenis, html.lenis body{ height:auto; }
+    .lenis.lenis-smooth{ scroll-behavior:auto !important; }
+    .lenis.lenis-stopped{ overflow:hidden; }
     .display{ font-family:'Clash Display','Satoshi',sans-serif; letter-spacing:-.01em; }
     p{ color:#cbd5e1; }
 
@@ -125,7 +162,9 @@
     .grid-floor{ position:fixed; inset:auto 0 0 0; height:55vh; z-index:0; pointer-events:none;
       background-image:linear-gradient(rgba(16,185,129,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(16,185,129,.10) 1px,transparent 1px);
       background-size:46px 46px; transform:perspective(420px) rotateX(62deg); transform-origin:bottom; opacity:.5;
-      mask-image:linear-gradient(to top,#000,transparent 80%); -webkit-mask-image:linear-gradient(to top,#000,transparent 80%); }
+      mask-image:linear-gradient(to top,#000,transparent 80%); -webkit-mask-image:linear-gradient(to top,#000,transparent 80%);
+      animation:gridmove 14s linear infinite; }
+    @keyframes gridmove{ to{ background-position:0 46px, 0 46px; } }
     .grain{ position:fixed; inset:0; z-index:1; pointer-events:none; opacity:.04; mix-blend-mode:overlay;
       background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
 
@@ -146,6 +185,7 @@
     .tilt .pop{ transform:translateZ(40px); }
 
     .reveal{ opacity:0; transform:translateY(40px); }
+    .trust-badge{ display:inline-flex; align-items:center; gap:.4rem; font-size:.78rem; font-weight:600; color:#cbd5e1; padding:.45rem .85rem; border-radius:9999px; background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.1); backdrop-filter:blur(8px); }
     .float{ animation:fl 6s ease-in-out infinite; }
     .float.s2{ animation-duration:7.5s; animation-delay:-2s; }
     .float.s3{ animation-duration:9s; animation-delay:-4s; }
@@ -165,319 +205,242 @@
     .faq.open .ic{ transform:rotate(45deg); }
     .ic{ transition:transform .3s; }
     ::selection{ background:#10b981; color:#04110b; }
+    .hw, .marquee-wrap, #heroScene, #demoCard, #showcaseCard{ will-change:transform; }
+
+    /* ---------- interactive motion layer ---------- */
+    #particles{ position:fixed; inset:0; z-index:2; pointer-events:none; }
+    .cursor-dot{ position:fixed; top:0; left:0; width:8px; height:8px; border-radius:50%; background:#34d399;
+      z-index:100; pointer-events:none; mix-blend-mode:screen; box-shadow:0 0 14px #34d399, 0 0 40px rgba(52,211,153,.5); }
+    .cursor-ring{ position:fixed; top:0; left:0; width:38px; height:38px; border-radius:50%;
+      border:1.5px solid rgba(52,211,153,.55); z-index:100; pointer-events:none; transition:width .25s,height .25s,border-color .25s; }
+    .cursor-ring.hot{ width:64px; height:64px; border-color:rgba(34,211,238,.9); }
+    @media (max-width:820px), (pointer:coarse){ .cursor-dot,.cursor-ring,#particles{ display:none; } }
+    .spot{ position:relative; }
+    .spot::after{ content:''; position:absolute; inset:0; border-radius:inherit; pointer-events:none; opacity:0; transition:opacity .35s;
+      background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%), rgba(16,185,129,.16), transparent 65%); }
+    .spot:hover::after{ opacity:1; }
+
+    /* ---------- aurora behind hero headline ---------- */
+    .aurora{ position:absolute; inset:-8% -18% auto -18%; height:70%; z-index:0; filter:blur(70px); opacity:.42; pointer-events:none; }
+    .aurora span{ position:absolute; width:46%; height:62%; border-radius:50%; }
+    .aurora span:nth-child(1){ left:10%; top:4%; background:conic-gradient(from 0deg,#10b981,#22d3ee,#8b5cf6,#10b981); animation:aur 16s linear infinite; }
+    .aurora span:nth-child(2){ right:8%; top:18%; background:conic-gradient(from 180deg,#8b5cf6,#22d3ee,#10b981,#8b5cf6); animation:aur 21s linear infinite reverse; }
+    @keyframes aur{ 0%{ transform:rotate(0deg) scale(1);} 50%{ transform:rotate(180deg) scale(1.3);} 100%{ transform:rotate(360deg) scale(1);} }
+
+    /* ---------- rotating conic glow border ---------- */
+    @property --angle{ syntax:'<angle>'; initial-value:0deg; inherits:false; }
+    .glow-border{ position:relative; }
+    .glow-border::before{ content:''; position:absolute; inset:-1px; border-radius:inherit; padding:1.5px;
+      background:conic-gradient(from var(--angle), transparent 8%, rgba(16,185,129,.9) 22%, rgba(34,211,238,1) 30%, rgba(139,92,246,.7) 38%, transparent 52%);
+      -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite:xor; mask-composite:exclude;
+      animation:spinb 5s linear infinite; pointer-events:none; opacity:0; transition:opacity .45s; }
+    .glow-border:hover::before{ opacity:1; }
+    .glow-border.glow-on::before{ opacity:.55; }
+    @keyframes spinb{ to{ --angle:360deg; } }
+
+    /* ---------- button shine sweep ---------- */
+    .btn{ overflow:hidden; }
+    .btn::before{ content:''; position:absolute; top:0; left:-85%; width:55%; height:100%;
+      background:linear-gradient(105deg, transparent, rgba(255,255,255,.4), transparent);
+      transform:skewX(-20deg); animation:shine 4.5s ease-in-out infinite; pointer-events:none; }
+    @keyframes shine{ 0%,55%{ left:-85%; } 85%,100%{ left:135%; } }
+
+    /* ---------- marquee pills bob wave ---------- */
+    .mq-pill{ animation:bob 3.8s ease-in-out infinite; }
+    .mq-pill:nth-child(odd){ animation-delay:-1.9s; }
+    .mq-pill:nth-child(3n){ animation-delay:-.9s; }
+    @keyframes bob{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-4px);} }
+
+    /* ---------- side dot navigation ---------- */
+    #dotnav{ position:fixed; right:22px; top:50%; transform:translateY(-50%); z-index:55; display:flex; flex-direction:column; gap:14px; }
+    #dotnav a{ width:9px; height:9px; border-radius:50%; background:rgba(255,255,255,.18); transition:all .3s; display:block; }
+    #dotnav a:hover{ background:rgba(52,211,153,.6); }
+    #dotnav a.on{ background:#34d399; box-shadow:0 0 14px #34d399; transform:scale(1.5); }
+    @media (max-width:1100px){ #dotnav{ display:none; } }
+    @media (prefers-reduced-motion: reduce){
+      .reveal,.hw{ opacity:1 !important; transform:none !important; filter:none !important; }
+      .grid-floor{ animation:none; }
+    }
     .badge-dot{ width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 0 0 rgba(52,211,153,.6); animation:pl 2s infinite; }
     @keyframes pl{ 0%{ box-shadow:0 0 0 0 rgba(52,211,153,.6);} 70%{ box-shadow:0 0 0 10px rgba(52,211,153,0);} 100%{ box-shadow:0 0 0 0 rgba(52,211,153,0);} }
   </style>
-</head>
+</link></link></link><style>img{max-width:100%;height:auto}summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #34d399;outline-offset:4px}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1!important;transform:none!important}}</style></head>
 <body>
-
-  <div class="bg-wrap"><div class="orb a"></div><div class="orb b"></div><div class="orb c"></div></div>
-  <div class="grid-floor"></div>
-  <div class="grain"></div>
-  <div id="progress" style="position:fixed;top:0;left:0;height:3px;width:0;z-index:60;background:linear-gradient(90deg,#10b981,#22d3ee,#a78bfa)"></div>
-
-  <!-- NAV -->
-  <header id="nav" class="sticky top-0 z-50 transition-all duration-300">
-    <nav class="wrap flex items-center justify-between py-5">
-      <a href="#" class="flex items-center gap-2.5">
-        <span class="relative w-10 h-10 rounded-2xl flex items-center justify-center text-white font-black display text-xl float"
-              style="background:linear-gradient(135deg,#10b981,#0d9488);box-shadow:0 8px 24px rgba(16,185,129,.5)">P
-          <span style="position:absolute;inset:-2px;border-radius:18px;border:1px solid rgba(52,211,153,.4)"></span>
-        </span>
-        <span class="font-extrabold text-xl">PackSlip</span>
-      </a>
-      <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-300">
-        <a href="#features" class="hover:text-white transition">Features</a>
-        <a href="#value" class="hover:text-white transition">Why us</a>
-        <a href="#how" class="hover:text-white transition">How it works</a>
-        <a href="#faq" class="hover:text-white transition">FAQ</a>
-      </div>
-      <a href="https://apps.shopify.com/packslip-dev" target="_blank" rel="noopener" class="btn !py-2.5 !px-5 text-sm">Install Free</a>
-    </nav>
-  </header>
-
-  <!-- HERO -->
-  <section class="wrap pt-14 pb-28 text-center scene">
-    <div class="reveal inline-flex items-center gap-2 glass px-4 py-1.5 rounded-full text-xs font-bold text-emerald-300 mb-7">
-      <span class="badge-dot"></span> 34 modules · One app · 100% Free
-    </div>
-
-    <h1 id="headline" class="display text-5xl sm:text-7xl md:text-[5.2rem] font-black leading-[1.02] max-w-4xl mx-auto">
-      <span class="hw inline-block">Run</span> <span class="hw inline-block">your</span> <span class="hw inline-block">whole</span> <span class="hw inline-block">store's</span><br>
-      <span class="hw inline-block grad-text">fulfillment</span> <span class="hw inline-block">in</span> <span class="hw inline-block">one</span> <span class="hw inline-block">app</span>
-    </h1>
-
-    <p class="reveal mt-7 text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
-      Packing slips, bulk fulfillment, branded order tracking, WhatsApp &amp; email alerts, exports and more —
-      everything your Shopify store needs after checkout. Beautiful, fast and free.
-    </p>
-
-    <div class="reveal mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
-      <a href="https://apps.shopify.com/packslip-dev" target="_blank" rel="noopener" class="btn text-base w-full sm:w-auto justify-center">🚀 Install Free on Shopify</a>
-      <a href="#features" class="btn btn-ghost text-base w-full sm:w-auto justify-center">Explore features</a>
-    </div>
-    <p class="reveal mt-4 text-xs text-slate-400">No credit card · Installs in seconds · Works with any theme</p>
-
-    <!-- 3D hero scene -->
-    <div class="relative mt-20 max-w-4xl mx-auto" style="perspective:1600px">
-      <div id="hero3d" class="tilt reveal relative" style="transform:rotateX(14deg) rotateY(-8deg)">
-        <!-- floating chips -->
-        <div class="chip pop float glass rounded-2xl px-4 py-3 text-left hidden sm:block" style="top:-30px;left:-50px;z-index:20">
-          <p class="text-xs text-slate-300">New order 🎉</p><p class="text-sm font-bold text-white">#1042 · €183</p>
-        </div>
-        <div class="chip pop float s2 glass rounded-2xl px-4 py-3 text-left hidden sm:block" style="top:60px;right:-60px;z-index:20">
-          <p class="text-xs text-emerald-300 font-bold">✓ Shipped</p><p class="text-sm font-bold text-white">Tracking sent</p>
-        </div>
-        <div class="chip pop float s3 glass rounded-2xl px-4 py-3 text-left hidden sm:block" style="bottom:-26px;left:30px;z-index:20">
-          <p class="text-xs text-slate-300">WhatsApp</p><p class="text-sm font-bold text-white">💬 Delivered ✅</p>
-        </div>
-
-        <div class="rounded-[26px] p-3 glass" style="box-shadow:0 40px 90px rgba(0,0,0,.55)">
-          <div class="rounded-[18px] overflow-hidden" style="background:linear-gradient(160deg,#0c1322,#0a0f1a);border:1px solid rgba(255,255,255,.08)">
-            <div class="flex items-center gap-1.5 px-4 py-3 border-b border-white/5">
-              <span class="w-3 h-3 rounded-full" style="background:#ff5f57"></span>
-              <span class="w-3 h-3 rounded-full" style="background:#febc2e"></span>
-              <span class="w-3 h-3 rounded-full" style="background:#28c840"></span>
-              <span class="ml-3 text-xs text-slate-400">PackSlip — Dashboard</span>
-            </div>
-            <img src="landing-1.png" alt="PackSlip Shopify dashboard — orders, modules and fulfillment overview" width="2508" height="1404" class="w-full block" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- MARQUEE -->
-  <section class="py-10 overflow-hidden relative z-10">
-    <div style="-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)">
-      <div class="marquee">
-        <span class="mq-pill"><span class="d"></span>📦 Packing Slips</span>
-        <span class="mq-pill"><span class="d"></span>🚚 Bulk Fulfillment</span>
-        <span class="mq-pill"><span class="d"></span>📍 Branded Tracking</span>
-        <span class="mq-pill"><span class="d"></span>💬 WhatsApp Alerts</span>
-        <span class="mq-pill"><span class="d"></span>📧 Email Reports</span>
-        <span class="mq-pill"><span class="d"></span>📊 Order Exports</span>
-        <span class="mq-pill"><span class="d"></span>⭐ Product Reviews</span>
-        <span class="mq-pill"><span class="d"></span>🛒 Abandoned Cart</span>
-        <span class="mq-pill"><span class="d"></span>📥 Email Capture</span>
-        <span class="mq-pill"><span class="d"></span>🔔 Back in Stock</span>
-        <span class="mq-pill"><span class="d"></span>📦 Packing Slips</span>
-        <span class="mq-pill"><span class="d"></span>🚚 Bulk Fulfillment</span>
-        <span class="mq-pill"><span class="d"></span>📍 Branded Tracking</span>
-        <span class="mq-pill"><span class="d"></span>💬 WhatsApp Alerts</span>
-        <span class="mq-pill"><span class="d"></span>📧 Email Reports</span>
-        <span class="mq-pill"><span class="d"></span>📊 Order Exports</span>
-        <span class="mq-pill"><span class="d"></span>⭐ Product Reviews</span>
-        <span class="mq-pill"><span class="d"></span>🛒 Abandoned Cart</span>
-        <span class="mq-pill"><span class="d"></span>📥 Email Capture</span>
-        <span class="mq-pill"><span class="d"></span>🔔 Back in Stock</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- STATS -->
-  <section class="wrap py-20 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-    <div class="reveal"><div class="display text-5xl font-black grad-text" data-count="34">0</div><p class="mt-2 text-sm text-slate-300 font-semibold">Modules</p></div>
-    <div class="reveal"><div class="display text-5xl font-black grad-text" data-count="100">0</div><p class="mt-2 text-sm text-slate-300 font-semibold">% Free</p></div>
-    <div class="reveal"><div class="display text-5xl font-black grad-text">1</div><p class="mt-2 text-sm text-slate-300 font-semibold">App for all</p></div>
-    <div class="reveal"><div class="display text-5xl font-black grad-text">∞</div><p class="mt-2 text-sm text-slate-300 font-semibold">Orders</p></div>
-  </section>
-
-  <!-- FEATURES -->
-  <section id="features" class="wrap py-16">
-    <div class="text-center max-w-2xl mx-auto mb-14">
-      <p class="reveal text-emerald-300 font-bold text-sm uppercase tracking-[.2em]">Features</p>
-      <h2 class="reveal display text-3xl sm:text-5xl font-black mt-3">Everything after checkout</h2>
-      <p class="reveal text-slate-300 mt-4">One install. Every fulfillment tool. No add-ons, no upsells.</p>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 scene" id="cards">
-      <div class="reveal tilt glass rounded-2xl p-6"><div class="pop"><div class="w-12 h-12 rounded-xl flex items-center justify-center text-2xl mb-4" style="background:rgba(16,185,129,.15);border:1px solid rgba(16,185,129,.25)">📦</div><h3 class="text-lg font-extrabold">Packing Slips</h3><p class="text-sm text-slate-300 mt-2 leading-relaxed">Print branded packing slips for any order. Custom templates, logo, colours and fonts.</p></div></div>
-      <div class="reveal tilt glass rounded-2xl p-6"><div class="pop"><div class="w-12 h-12 rounded-xl flex items-center justify-center text-2xl mb-4" style="background:rgba(13,148,136,.15);border:1px solid rgba(13,148,136,.25)">🚚</div><h3 class="text-lg font-extrabold">Bulk Fulfillment</h3><p class="text-sm text-slate-300 mt-2 leading-relaxed">Fulfill hundreds of orders in one click. Upload tracking via CSV and auto-notify buyers.</p></div></div>
-      <div class="reveal tilt glass rounded-2xl p-6"><div class="pop"><div class="w-12 h-12 rounded-xl flex items-center justify-center text-2xl mb-4" style="background:rgba(139,92,246,.15);border:1px solid rgba(139,92,246,.25)">📍</div><h3 class="text-lg font-extrabold">Branded Tracking</h3><p class="text-sm text-slate-300 mt-2 leading-relaxed">Keep customers on your store — progress bar, timeline and full branding.</p></div></div>
-      <div class="reveal tilt glass rounded-2xl p-6"><div class="pop"><div class="w-12 h-12 rounded-xl flex items-center justify-center text-2xl mb-4" style="background:rgba(34,197,94,.15);border:1px solid rgba(34,197,94,.25)">💬</div><h3 class="text-lg font-extrabold">WhatsApp &amp; Email</h3><p class="text-sm text-slate-300 mt-2 leading-relaxed">Automatic order, shipping and delivery alerts. Fewer "where is my order?" tickets.</p></div></div>
-      <div class="reveal tilt glass rounded-2xl p-6"><div class="pop"><div class="w-12 h-12 rounded-xl flex items-center justify-center text-2xl mb-4" style="background:rgba(56,189,248,.15);border:1px solid rgba(56,189,248,.25)">📊</div><h3 class="text-lg font-extrabold">Exports &amp; Reports</h3><p class="text-sm text-slate-300 mt-2 leading-relaxed">Export orders to CSV/XLSX for any 3PL. Daily summaries and value reports.</p></div></div>
-      <div class="reveal tilt glass rounded-2xl p-6"><div class="pop"><div class="w-12 h-12 rounded-xl flex items-center justify-center text-2xl mb-4" style="background:rgba(236,72,153,.15);border:1px solid rgba(236,72,153,.25)">🪄</div><h3 class="text-lg font-extrabold">Storefront Boosters</h3><p class="text-sm text-slate-300 mt-2 leading-relaxed">Reviews, abandoned cart, email capture, back-in-stock, trust badges — built in.</p></div></div>
-    </div>
-  </section>
-
-  <!-- SHOWCASE -->
-  <section id="showcase" class="wrap py-16">
-    <div class="text-center max-w-2xl mx-auto mb-12">
-      <p class="reveal text-emerald-300 font-bold text-sm uppercase tracking-[.2em]">See it in action</p>
-      <h2 class="reveal display text-3xl sm:text-5xl font-black mt-3">Beautiful, right inside Shopify</h2>
-      <p class="reveal text-slate-300 mt-4">All 34 modules in one clean dashboard — no clutter, no extra logins.</p>
-    </div>
-    <div class="reveal scene">
-      <div class="tilt rounded-[26px] p-3 glass mx-auto max-w-4xl" style="box-shadow:0 40px 90px rgba(0,0,0,.5)">
-        <div class="rounded-[18px] overflow-hidden border border-white/10">
-          <div class="flex items-center gap-1.5 px-4 py-3 border-b border-white/5">
-            <span class="w-3 h-3 rounded-full" style="background:#ff5f57"></span>
-            <span class="w-3 h-3 rounded-full" style="background:#febc2e"></span>
-            <span class="w-3 h-3 rounded-full" style="background:#28c840"></span>
-            <span class="ml-3 text-xs text-slate-400">PackSlip — Modules</span>
-          </div>
-          <img src="landing-2.png" alt="PackSlip modules — packing slips, bulk fulfillment, tracking, WhatsApp alerts and more" width="2508" height="1404" class="w-full block" loading="lazy">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- VALUE -->
-  <section id="value" class="wrap py-16">
-    <div class="reveal glass rounded-[28px] p-8 sm:p-12">
-      <div class="grid lg:grid-cols-2 gap-10 items-center">
-        <div>
-          <p class="text-emerald-300 font-bold text-sm uppercase tracking-[.2em]">Save money</p>
-          <h2 class="display text-3xl sm:text-4xl font-black mt-3 leading-tight">One app instead of <span class="grad-text">five</span></h2>
-          <p class="text-slate-300 mt-4 leading-relaxed">Most stores pay for separate apps for slips, fulfillment, tracking and alerts. PackSlip replaces them all — in a single free install.</p>
-          <a href="https://apps.shopify.com/packslip-dev" target="_blank" rel="noopener" class="btn mt-7">Replace them free →</a>
-        </div>
-        <div class="space-y-3">
-          <div class="flex items-center gap-3 glass rounded-xl px-4 py-3"><span class="text-rose-400 line-through text-sm flex-1">Packing slip app · $10/mo</span><span class="text-emerald-300 font-bold text-sm">✓ Included</span></div>
-          <div class="flex items-center gap-3 glass rounded-xl px-4 py-3"><span class="text-rose-400 line-through text-sm flex-1">Order tracking app · $12/mo</span><span class="text-emerald-300 font-bold text-sm">✓ Included</span></div>
-          <div class="flex items-center gap-3 glass rounded-xl px-4 py-3"><span class="text-rose-400 line-through text-sm flex-1">Bulk fulfillment app · $15/mo</span><span class="text-emerald-300 font-bold text-sm">✓ Included</span></div>
-          <div class="flex items-center gap-3 glass rounded-xl px-4 py-3"><span class="text-rose-400 line-through text-sm flex-1">WhatsApp / email alerts · $19/mo</span><span class="text-emerald-300 font-bold text-sm">✓ Included</span></div>
-          <div class="flex items-center gap-3 rounded-xl px-4 py-3" style="background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.4)"><span class="font-extrabold text-sm flex-1">PackSlip — all of the above</span><span class="grad-text font-black display text-lg">$0</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW -->
-  <section id="how" class="wrap py-20">
-    <div class="text-center mb-14">
-      <p class="reveal text-emerald-300 font-bold text-sm uppercase tracking-[.2em]">How it works</p>
-      <h2 class="reveal display text-3xl sm:text-5xl font-black mt-3">Live in under a minute</h2>
-    </div>
-    <div class="grid md:grid-cols-3 gap-6 scene">
-      <div class="reveal tilt glass rounded-2xl p-7 text-center"><div class="pop"><div class="display text-5xl font-black grad-text mb-3">1</div><h3 class="font-extrabold text-lg">Install free</h3><p class="text-sm text-slate-300 mt-2">Add PackSlip from the Shopify App Store. No card, no setup fee.</p></div></div>
-      <div class="reveal tilt glass rounded-2xl p-7 text-center"><div class="pop"><div class="display text-5xl font-black grad-text mb-3">2</div><h3 class="font-extrabold text-lg">Open dashboard</h3><p class="text-sm text-slate-300 mt-2">All 34 modules unlock instantly inside your Shopify admin.</p></div></div>
-      <div class="reveal tilt glass rounded-2xl p-7 text-center"><div class="pop"><div class="display text-5xl font-black grad-text mb-3">3</div><h3 class="font-extrabold text-lg">Start fulfilling</h3><p class="text-sm text-slate-300 mt-2">Print, bulk-fulfill, track and notify — all in one place.</p></div></div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="wrap py-20">
-    <div class="reveal relative overflow-hidden rounded-[28px] p-10 sm:p-16 text-center" style="border:1px solid rgba(16,185,129,.3);background:radial-gradient(130% 130% at 50% 0%, rgba(16,185,129,.20), rgba(6,8,15,0) 62%)">
-      <div class="inline-flex items-center gap-2 glass px-4 py-1.5 rounded-full text-xs font-bold text-emerald-300 mb-6"><span class="badge-dot"></span> Limited-time launch offer</div>
-      <h2 class="display text-4xl sm:text-6xl font-black">Free to install.<br class="sm:hidden"> Free to use.</h2>
-      <p class="text-slate-300 mt-4 max-w-lg mx-auto">Get every module, unlimited, at no charge. Be one of the first stores running their whole fulfillment on PackSlip.</p>
-      <a href="https://apps.shopify.com/packslip-dev" target="_blank" rel="noopener" class="btn mt-9 text-lg !px-10 !py-4">🚀 Install PackSlip Free</a>
-      <p class="text-xs text-slate-400 mt-4">Works with any Shopify theme · 2026-04 API · GDPR compliant</p>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq" class="wrap py-16 max-w-3xl">
-    <h2 class="reveal display text-3xl sm:text-4xl font-black text-center mb-10">Questions, answered</h2>
-    <div class="space-y-3">
-      <div class="faq reveal glass rounded-2xl p-5 cursor-pointer"><div class="flex items-center justify-between"><h3 class="font-bold">Is PackSlip really free?</h3><span class="ic text-emerald-300 text-2xl font-light">+</span></div><div class="faq-a"><p class="text-sm text-slate-300 mt-3">Yes — all 34 modules are completely free to install and use right now. No hidden fees, no locked features.</p></div></div>
-      <div class="faq reveal glass rounded-2xl p-5 cursor-pointer"><div class="flex items-center justify-between"><h3 class="font-bold">Does it work with my theme?</h3><span class="ic text-emerald-300 text-2xl font-light">+</span></div><div class="faq-a"><p class="text-sm text-slate-300 mt-3">Absolutely. PackSlip runs inside your Shopify admin and its storefront features install on any theme in one click.</p></div></div>
-      <div class="faq reveal glass rounded-2xl p-5 cursor-pointer"><div class="flex items-center justify-between"><h3 class="font-bold">Can I bulk-import tracking numbers?</h3><span class="ic text-emerald-300 text-2xl font-light">+</span></div><div class="faq-a"><p class="text-sm text-slate-300 mt-3">Yes. Upload a CSV with order and tracking numbers — PackSlip fulfills them in one click and notifies your customers.</p></div></div>
-      <div class="faq reveal glass rounded-2xl p-5 cursor-pointer"><div class="flex items-center justify-between"><h3 class="font-bold">Is my data safe?</h3><span class="ic text-emerald-300 text-2xl font-light">+</span></div><div class="faq-a"><p class="text-sm text-slate-300 mt-3">PackSlip only accesses the Shopify data it needs via the official API and never sells your data. See our <a href="https://app.arsdeveloper.co.uk/legal/privacy" class="text-emerald-300 underline">privacy policy</a>.</p></div></div>
-    </div>
-  </section>
-
-  <!-- SEO CONTENT -->
-  <section class="wrap py-20">
-    <div class="text-center max-w-2xl mx-auto mb-12">
-      <p class="reveal text-emerald-300 font-bold text-sm uppercase tracking-[.2em]">Why PackSlip</p>
-      <h2 class="reveal display text-3xl sm:text-5xl font-black mt-3">The free Shopify app that does it all</h2>
-    </div>
-
-    <div class="reveal glass rounded-3xl p-8 sm:p-10 max-w-3xl mx-auto space-y-4 text-slate-300 leading-relaxed text-[15px]">
-      <p>PackSlip is a <strong>free Shopify app</strong> that brings every post-checkout tool into one place. Instead of paying for a separate <strong>packing slip app</strong>, an <strong>order tracking app</strong>, a <strong>bulk fulfillment app</strong> and a notifications app, Shopify merchants install PackSlip once and unlock all 34 modules at no cost.</p>
-      <p>Print professional, branded <strong>packing slips</strong> for any order; <strong>fulfill orders in bulk</strong> and import tracking numbers from a CSV in one click; give customers a <strong>branded order tracking page</strong> with a live progress bar and timeline; and send automatic <strong>WhatsApp and email shipping notifications</strong> — all from your Shopify admin.</p>
-      <p>Whether you run a small store or ship hundreds of orders a day, PackSlip saves time, reduces "where is my order?" tickets, and keeps customers on your own branded experience. It works with any Shopify theme, supports the latest Shopify Admin API, and is fully GDPR compliant.</p>
-    </div>
-
-    <div class="grid md:grid-cols-2 gap-6 mt-6 max-w-4xl mx-auto">
-      <div class="reveal glass rounded-2xl p-7">
-        <h3 class="display text-xl font-black mb-5">Who is PackSlip for?</h3>
-        <ul class="space-y-3 text-slate-300 text-[15px]">
-          <li class="flex gap-3"><span class="text-emerald-400 font-bold">✓</span><span>Dropshipping &amp; print-on-demand stores that fulfill in bulk</span></li>
-          <li class="flex gap-3"><span class="text-emerald-400 font-bold">✓</span><span>Fashion, footwear &amp; lifestyle brands that want branded slips</span></li>
-          <li class="flex gap-3"><span class="text-emerald-400 font-bold">✓</span><span>Stores shipping internationally with multi-carrier tracking</span></li>
-          <li class="flex gap-3"><span class="text-emerald-400 font-bold">✓</span><span>Any merchant who wants fewer apps &amp; a lower monthly bill</span></li>
-        </ul>
-      </div>
-      <div class="reveal glass rounded-2xl p-7">
-        <h3 class="display text-xl font-black mb-5">Why merchants choose PackSlip</h3>
-        <ul class="space-y-3 text-slate-300 text-[15px]">
-          <li class="flex gap-3"><span class="text-emerald-400 font-bold">✓</span><span><strong class="text-white">One app, not five</strong> — slips, fulfillment, tracking &amp; alerts in one install</span></li>
-          <li class="flex gap-3"><span class="text-emerald-400 font-bold">✓</span><span><strong class="text-white">Free</strong> — all 34 modules, no locked features, no monthly fee</span></li>
-          <li class="flex gap-3"><span class="text-emerald-400 font-bold">✓</span><span><strong class="text-white">Fast setup</strong> — install &amp; start fulfilling in under a minute</span></li>
-          <li class="flex gap-3"><span class="text-emerald-400 font-bold">✓</span><span><strong class="text-white">Branded</strong> — your logo, your colours, your tracking page</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="text-center mt-10">
-      <a href="https://apps.shopify.com/packslip-dev" target="_blank" rel="noopener" class="btn">Install PackSlip free on Shopify →</a>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="border-t border-white/5 relative z-10">
-    <div class="wrap py-12 flex flex-col md:flex-row items-center justify-between gap-6">
-      <div class="flex items-center gap-2.5"><span class="w-9 h-9 rounded-xl flex items-center justify-center text-white font-black display" style="background:linear-gradient(135deg,#10b981,#0d9488)">P</span><span class="font-extrabold">PackSlip</span></div>
-      <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-slate-300">
-        <a href="https://apps.shopify.com/packslip-dev" target="_blank" rel="noopener" class="hover:text-white transition">Install</a>
-        <a href="https://app.arsdeveloper.co.uk/legal/privacy" class="hover:text-white transition">Privacy</a>
-        <a href="https://app.arsdeveloper.co.uk/legal/terms" class="hover:text-white transition">Terms</a>
-        <a href="https://app.arsdeveloper.co.uk/legal/refund" class="hover:text-white transition">Refund</a>
-      </div>
-      <p class="text-xs text-slate-300 font-medium">© 2026 PackSlip · ARS Developer</p>
-    </div>
-  </footer>
-
-  <script>
+<div class="bg-wrap"><div class="orb a"></div><div class="orb b"></div><div class="orb c"></div></div>
+<div class="grid-floor"></div>
+<canvas aria-hidden="true" id="particles"></canvas>
+<div class="grain"></div>
+<div aria-hidden="true" class="cursor-dot"></div>
+<div aria-hidden="true" class="cursor-ring"></div>
+<nav aria-label="Section navigation" id="dotnav">
+<a href="#hero" title="Top"></a>
+<a href="#features" title="Features"></a>
+<a href="#demo" title="Demo"></a>
+<a href="#value" title="Why us"></a>
+<a href="#how" title="How it works"></a>
+<a href="#faq" title="FAQ"></a>
+</nav>
+<div id="progress" style="position:fixed;top:0;left:0;height:3px;width:0;z-index:60;background:linear-gradient(90deg,#10b981,#22d3ee,#a78bfa)"></div>
+<!-- NAV -->
+<header class="sticky top-0 z-50 transition-all duration-300" id="nav">
+<nav class="wrap flex items-center justify-between py-5">
+<a class="flex items-center gap-2.5" href="#">
+<img alt="PackSlip logo" class="object-contain" height="52" src="/logo.png" style="width:52px;height:52px" width="52"/>
+<span class="font-extrabold text-xl">PackSlip</span>
+</a>
+<div class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-300">
+<a class="hover:text-white transition" href="#features">Features</a>
+<a class="hover:text-white transition" href="#demo">Demo</a>
+<a class="hover:text-white transition" href="#value">Why us</a>
+<a class="hover:text-white transition" href="#how">How it works</a>
+<a class="hover:text-white transition" href="#faq">FAQ</a>
+</div>
+<a class="btn !py-2.5 !px-5 text-sm" href="https://apps.shopify.com/packslip-dev" rel="noopener" target="_blank">View on Shopify App Store ↗</a>
+</nav>
+</header>
+<!-- HERO -->
+<section class="wrap pt-14 pb-28 text-center scene" id="hero">
+<div aria-hidden="true" class="aurora"><span></span><span></span></div>
+<div class="reveal inline-flex items-center gap-2 glass px-4 py-1.5 rounded-full text-xs font-bold text-emerald-300 mb-7">Published Shopify app · Free Core + optional AI Pro</div>
+<h1 class="display text-5xl sm:text-7xl md:text-[5.2rem] font-black leading-[1.02] max-w-4xl mx-auto" id="headline"><span class="hw inline-block">A clearer</span> <span class="hw inline-block grad-text">packing workflow.</span><br/><span class="hw inline-block">Inside Shopify.</span></h1>
+<p class="reveal mt-7 text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">Branded packing slips and invoices. A dispatch queue with review reasons. Combined SKU pick lists and deliberate fulfillment — with optional AI assistance when you need it.</p>
+<div class="reveal mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+<a class="btn text-base w-full sm:w-auto justify-center" href="https://apps.shopify.com/packslip-dev" rel="noopener" target="_blank">View on Shopify App Store ↗</a>
+<a class="btn btn-ghost text-base w-full sm:w-auto justify-center" href="#features">Explore features</a>
+</div>
+<p class="reveal mt-4 text-xs text-slate-400">Free Core available · AI Pro requires Shopify subscription approval · Setup depends on your workflow</p>
+<!-- trust badges -->
+<div class="reveal mt-7 flex flex-wrap items-center justify-center gap-2.5">
+</div>
+<!-- 3D hero scene -->
+<div class="relative mt-20 max-w-4xl mx-auto" id="heroScene" style="perspective:1600px">
+<div class="tilt reveal relative" id="hero3d" style="transform:rotateX(14deg) rotateY(-8deg)">
+<!-- floating chips -->
+<div class="rounded-[26px] p-3 glass" style="box-shadow:0 40px 90px rgba(0,0,0,.55)">
+<div class="rounded-[18px] overflow-hidden" style="background:linear-gradient(160deg,#0c1322,#0a0f1a);border:1px solid rgba(255,255,255,.08)">
+<div class="flex items-center gap-1.5 px-4 py-3 border-b border-white/5">
+<span class="w-3 h-3 rounded-full" style="background:#ff5f57"></span>
+<span class="w-3 h-3 rounded-full" style="background:#febc2e"></span>
+<span class="w-3 h-3 rounded-full" style="background:#28c840"></span>
+<span class="ml-3 text-xs text-slate-400">PackSlip — Dispatch Desk</span>
+</div>
+<figure><img alt="Actual PackSlip Dispatch Desk with fictional sample orders, ready and review counts" class="w-full block" height="655" loading="lazy" src="dispatch-sample.webp" width="1320"/><figcaption class="text-xs text-slate-400 p-4">Actual product UI · fictional sample orders in an existing test store. Demonstration counts are not merchant results.</figcaption></figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- MARQUEE -->
+<section class="py-10 overflow-hidden relative z-10">
+<div class="marquee-wrap" style="-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)">
+<div class="marquee">
+<span class="mq-pill"><span class="d"></span>📦 Packing Slips</span>
+<span class="mq-pill"><span class="d"></span>🚚 Bulk Fulfillment</span>
+<span class="mq-pill"><span class="d"></span>📍 Branded Tracking</span>
+<span class="mq-pill"><span class="d"></span>💬 WhatsApp Alerts</span>
+<span class="mq-pill"><span class="d"></span>📧 Email Reports</span>
+<span class="mq-pill"><span class="d"></span>📊 Order Exports</span>
+<span class="mq-pill"><span class="d"></span>⭐ Product Reviews</span>
+<span class="mq-pill"><span class="d"></span>🛒 Abandoned Cart</span>
+<span class="mq-pill"><span class="d"></span>📥 Email Capture</span>
+<span class="mq-pill"><span class="d"></span>🔔 Back in Stock</span>
+<span class="mq-pill"><span class="d"></span>📦 Packing Slips</span>
+<span class="mq-pill"><span class="d"></span>🚚 Bulk Fulfillment</span>
+<span class="mq-pill"><span class="d"></span>📍 Branded Tracking</span>
+<span class="mq-pill"><span class="d"></span>💬 WhatsApp Alerts</span>
+<span class="mq-pill"><span class="d"></span>📧 Email Reports</span>
+<span class="mq-pill"><span class="d"></span>📊 Order Exports</span>
+<span class="mq-pill"><span class="d"></span>⭐ Product Reviews</span>
+<span class="mq-pill"><span class="d"></span>🛒 Abandoned Cart</span>
+<span class="mq-pill"><span class="d"></span>📥 Email Capture</span>
+<span class="mq-pill"><span class="d"></span>🔔 Back in Stock</span>
+</div>
+</div>
+</section>
+<!-- DEMO VIDEO -->
+<section class="wrap py-16" id="demo"><h2 class="display text-3xl sm:text-4xl font-black text-center mb-8">See the actual Dispatch Desk</h2><figure class="glass rounded-2xl overflow-hidden"><img alt="Actual PackSlip fictional order queue showing payment and address review reasons alongside Dispatch Guard" class="w-full" height="720" loading="lazy" src="queue-review-sample.webp" width="1186"/><figcaption class="p-5 text-sm text-slate-300">Captured from the published app in the existing test store. Fictional sample orders; no merchant performance or customer data.</figcaption></figure></section>
+<!-- STATS -->
+<section class="wrap py-16 grid grid-cols-2 md:grid-cols-4 gap-6 text-center" id="stats"><div class="reveal"><div class="display text-3xl font-black grad-text">Free Core</div><p class="mt-2 text-sm text-slate-300">Daily packing tools</p></div><div class="reveal"><div class="display text-3xl font-black grad-text">$9.99/mo</div><p class="mt-2 text-sm text-slate-300">Optional AI Pro · USD</p></div><div class="reveal"><div class="display text-3xl font-black grad-text">14 days</div><p class="mt-2 text-sm text-slate-300">Trial for eligible first subscriptions</p></div><div class="reveal"><div class="display text-3xl font-black grad-text">100 credits</div><p class="mt-2 text-sm text-slate-300">Per UTC calendar month on AI Pro</p></div></section>
+<!-- FEATURES -->
+<section class="wrap py-16" id="features">
+<div class="text-center max-w-2xl mx-auto mb-14">
+<p class="reveal text-emerald-300 font-bold text-sm uppercase tracking-[.2em]">Features</p>
+<h2 class="reveal display text-3xl sm:text-5xl font-black mt-3">Prepare, review, then dispatch</h2>
+<p class="reveal text-slate-300 mt-4">Free daily tools. Optional advanced workflows. Human approval stays part of the process.</p>
+</div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 scene" id="cards"><div class="reveal tilt glass rounded-2xl p-6"><div class="pop"><h3 class="text-lg font-extrabold">Packing slips &amp; invoices</h3><p class="text-sm text-slate-300 mt-3 leading-relaxed">Free Core · Generate branded PDFs and preview document details before packing.</p></div></div><div class="reveal tilt glass rounded-2xl p-6"><div class="pop"><h3 class="text-lg font-extrabold">Dispatch queue &amp; SKU pick lists</h3><p class="text-sm text-slate-300 mt-3 leading-relaxed">Free Core · Review payment, address and recorded risk reasons. Build a combined pick list from ready orders.</p></div></div><div class="reveal tilt glass rounded-2xl p-6"><div class="pop"><h3 class="text-lg font-extrabold">Packing verification &amp; fulfillment</h3><p class="text-sm text-slate-300 mt-3 leading-relaxed">Free Core · Scan items and review the order before explicitly confirming fulfillment. Optional permissions may be needed.</p></div></div><div class="reveal tilt glass rounded-2xl p-6"><div class="pop"><h3 class="text-lg font-extrabold">Dispatch Guard &amp; saved counts</h3><p class="text-sm text-slate-300 mt-3 leading-relaxed">AI Pro · Station sessions, change checks, count records and handoff. Other apps and Shopify Admin are not locked.</p></div></div><div class="reveal tilt glass rounded-2xl p-6"><div class="pop"><h3 class="text-lg font-extrabold">AI assistance</h3><p class="text-sm text-slate-300 mt-3 leading-relaxed">AI Pro · Store assistance, product writing, dispatch explanations and morning briefs. Review generated output.</p></div></div><div class="reveal tilt glass rounded-2xl p-6"><div class="pop"><h3 class="text-lg font-extrabold">Cash Guard &amp; exceptions</h3><p class="text-sm text-slate-300 mt-3 leading-relaxed">AI Pro · Courier-statement analysis, dispute-letter drafts and saved delivery-exception review. No recovered-money guarantee.</p></div></div></div>
+</section>
+<!-- SHOWCASE -->
+<section class="wrap py-16" id="showcase">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<p class="reveal text-emerald-300 font-bold text-sm uppercase tracking-[.2em]">See it in action</p>
+<h2 class="reveal display text-3xl sm:text-5xl font-black mt-3">Beautiful, right inside Shopify</h2>
+<p class="reveal text-slate-300 mt-4">Documents, queue review and optional advanced assistance in one Shopify workspace.</p>
+</div>
+<div class="reveal scene">
+<div class="rounded-[26px] p-3 glass mx-auto max-w-4xl" id="showcaseCard" style="box-shadow:0 40px 90px rgba(0,0,0,.5)">
+<div class="rounded-[18px] overflow-hidden border border-white/10">
+<div class="flex items-center gap-1.5 px-4 py-3 border-b border-white/5">
+<span class="w-3 h-3 rounded-full" style="background:#ff5f57"></span>
+<span class="w-3 h-3 rounded-full" style="background:#febc2e"></span>
+<span class="w-3 h-3 rounded-full" style="background:#28c840"></span>
+<span class="ml-3 text-xs text-slate-400">PackSlip — Actual sample workspace</span>
+</div>
+<figure><img alt="Actual PackSlip Dispatch Desk with fictional sample orders, ready and review counts" class="w-full block" height="655" loading="lazy" src="dispatch-sample.webp" width="1320"/><figcaption class="text-xs text-slate-400 p-4">Actual product UI · fictional sample orders in an existing test store. Demonstration counts are not merchant results.</figcaption></figure>
+</div>
+</div>
+</div>
+</section>
+<!-- VALUE -->
+<section class="wrap py-16" id="value"><div class="reveal glass rounded-[28px] p-8 sm:p-12"><p class="text-emerald-300 font-bold text-sm uppercase tracking-[.2em]">Plans, without the guesswork</p><h2 class="display text-3xl sm:text-4xl font-black mt-3">Free Core. Optional AI Pro.</h2><div class="grid md:grid-cols-2 gap-6 mt-8"><article class="glass rounded-2xl p-6"><h3 class="font-bold text-xl">Free Core</h3><p class="display text-4xl font-black mt-4">$0</p><ul class="mt-5 space-y-3 text-slate-300"><li>Packing slips, invoices and CSV/Excel exports</li><li>Packing queue and combined SKU pick lists</li><li>Core packing verification and tracking</li><li>Existing saved reports remain accessible</li></ul></article><article class="glass rounded-2xl p-6 border border-emerald-400/40"><h3 class="font-bold text-xl">AI Pro · optional</h3><p class="display text-4xl font-black mt-4">$9.99<span class="text-base"> USD/month</span></p><ul class="mt-5 space-y-3 text-slate-300"><li>Dispatch Guard, count records and workflow configuration</li><li>AI assistance, product writing and briefs</li><li>Cash Guard statement analysis and dispute-letter drafts</li><li>100 AI credits per UTC calendar month</li></ul></article></div><p class="mt-6 text-sm text-slate-300 leading-relaxed">14-day trial for eligible first subscriptions. AI requests and briefs use 1 credit; statement uploads use 20. No automatic overage charges. Shopify presents subscription terms before approval. Carrier, messaging or other external services may charge separately. Non-AI workflow checks use no AI credits.</p><a class="btn mt-7" href="https://apps.shopify.com/packslip-dev">Review plans on Shopify →</a></div></section>
+<!-- HOW -->
+<section class="wrap py-20" id="how">
+<div class="text-center mb-14">
+<p class="reveal text-emerald-300 font-bold text-sm uppercase tracking-[.2em]">How it works</p>
+<h2 class="reveal display text-3xl sm:text-5xl font-black mt-3">Start with one real workflow</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-6 scene">
+<div class="reveal tilt glass rounded-2xl p-7 text-center"><div class="pop"><div class="display text-5xl font-black grad-text mb-3">1</div><h3 class="font-extrabold text-lg">Install free</h3><p class="text-sm text-slate-300 mt-2">Install from the official Shopify App Store and open the app inside Shopify Admin.</p></div></div>
+<div class="reveal tilt glass rounded-2xl p-7 text-center"><div class="pop"><div class="display text-5xl font-black grad-text mb-3">2</div><h3 class="font-extrabold text-lg">Open dashboard</h3><p class="text-sm text-slate-300 mt-2">Configure your documents and preview with test data. Free Core does not require AI Pro.</p></div></div>
+<div class="reveal tilt glass rounded-2xl p-7 text-center"><div class="pop"><div class="display text-5xl font-black grad-text mb-3">3</div><h3 class="font-extrabold text-lg">Start fulfilling</h3><p class="text-sm text-slate-300 mt-2">Review the current order, packing checks and optional permissions before confirming fulfillment.</p></div></div>
+</div>
+</section>
+<!-- CTA -->
+<section class="wrap py-20">
+<div class="reveal relative overflow-hidden rounded-[28px] p-10 sm:p-16 text-center" id="ctaBox" style="border:1px solid rgba(16,185,129,.3);background:radial-gradient(130% 130% at 50% 0%, rgba(16,185,129,.20), rgba(6,8,15,0) 62%)">
+<div class="inline-flex items-center gap-2 glass px-4 py-1.5 rounded-full text-xs font-bold text-emerald-300 mb-6">Free Core + optional AI Pro</div>
+<h2 class="display text-4xl sm:text-6xl font-black">Your next packing decision, clearer.</h2>
+<p class="text-slate-300 mt-4 max-w-lg mx-auto">Start with documents and the packing queue. Choose AI Pro only if its advanced workflow tools and credit allowance fit your store.</p>
+<a class="btn mt-9 text-lg !px-10 !py-4" href="https://apps.shopify.com/packslip-dev" rel="noopener" target="_blank">View on Shopify App Store ↗</a>
+<p class="text-xs text-slate-400 mt-4">Shopify Admin workspace · Storefront blocks and integrations need setup and permissions</p>
+</div>
+</section>
+<!-- FAQ -->
+<section class="wrap py-16 max-w-3xl" id="faq"><h2 class="display text-3xl sm:text-5xl font-black mb-8">Questions before you install</h2><details class="glass rounded-2xl p-5 mb-3"><summary class="font-bold cursor-pointer">Is every feature free?</summary><p class="text-sm text-slate-300 mt-3 leading-relaxed">No. Free Core includes packing slips, invoices, exports, the packing queue, SKU pick lists and core verification. Advanced workflows and AI assistance are optional AI Pro.</p></details><details class="glass rounded-2xl p-5 mb-3"><summary class="font-bold cursor-pointer">What does AI Pro cost?</summary><p class="text-sm text-slate-300 mt-3 leading-relaxed">US$9.99/month with a 14-day trial for eligible first subscriptions. Shopify presents the billing terms for approval.</p></details><details class="glass rounded-2xl p-5 mb-3"><summary class="font-bold cursor-pointer">What are the AI credit limits?</summary><p class="text-sm text-slate-300 mt-3 leading-relaxed">100 credits per UTC calendar month on AI Pro. AI requests and briefs use 1 credit; statement uploads use 20. There are no automatic overage charges.</p></details><details class="glass rounded-2xl p-5 mb-3"><summary class="font-bold cursor-pointer">Does a ready queue or printed slip confirm shipment?</summary><p class="text-sm text-slate-300 mt-3 leading-relaxed">No. Queue checks guide preparation and a PDF is a document. Your team reviews details and explicitly confirms fulfillment.</p></details><details class="glass rounded-2xl p-5 mb-3"><summary class="font-bold cursor-pointer">Are courier and warehouse accounts included?</summary><p class="text-sm text-slate-300 mt-3 leading-relaxed">No. Compatible carrier and ShipStation features require your own account, credentials and setup. Third-party charges may apply. Connectivity and actual tracking must be verified.</p></details><details class="glass rounded-2xl p-5 mb-3"><summary class="font-bold cursor-pointer">Where can I review data access?</summary><p class="text-sm text-slate-300 mt-3 leading-relaxed">Review the Shopify listing and the app privacy policy before installing. Optional capabilities request permissions only when needed.</p></details></section>
+<!-- SEO CONTENT -->
+<section class="wrap py-16" id="seo"><div class="reveal glass rounded-2xl p-8"><h2 class="display text-3xl font-black">Built for the practical work of packing.</h2><p class="mt-5 text-slate-300 leading-relaxed">PackSlip: Slips &amp; Fulfillment brings printable documents, packing review and deliberate fulfillment into Shopify Admin. It is built with Laravel/PHP, Shopify GraphQL Admin API, webhooks, SQLite, queues and Blade/JavaScript.</p><p class="mt-4 text-slate-300 leading-relaxed">Current carrier and warehouse features depend on compatible external accounts. There is no guarantee of delivery, recovered money or error-free dispatch. Return restocking needs inspection and optional permissions; exchanges and unsupported money settlement remain in Shopify Admin.</p><div class="mt-6 flex flex-wrap gap-4"><a class="btn" href="https://apps.shopify.com/packslip-dev">View on Shopify App Store ↗</a><a class="btn btn-ghost" href="https://anastanveer.com/case-studies/packslip-shopify-slips-fulfillment/">Read the product case study</a><a class="text-emerald-300 underline py-4" href="https://anastanveer.com/blog/how-to-print-packing-slips-shopify-free-app/">Packing-slip guide</a></div></div></section>
+<!-- FOOTER -->
+<footer class="border-t border-white/5 relative z-10">
+<div class="wrap py-12 flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-2.5"><img alt="PackSlip logo" class="object-contain" height="44" loading="lazy" src="/logo.png" style="width:44px;height:44px" width="44"/><span class="font-extrabold">PackSlip</span></div>
+<div class="flex flex-wrap items-center justify-center gap-6 text-sm text-slate-300">
+<a class="hover:text-white transition" href="https://apps.shopify.com/packslip-dev" rel="noopener" target="_blank">Install</a>
+<a class="hover:text-white transition" href="https://app.arsdeveloper.co.uk/legal/privacy">Privacy</a>
+<a class="hover:text-white transition" href="https://app.arsdeveloper.co.uk/legal/terms">Terms</a>
+<a class="hover:text-white transition" href="https://app.arsdeveloper.co.uk/legal/refund">Refund</a>
+</div>
+<p class="text-xs text-slate-300 font-medium">© 2026 PackSlip · ARS Developer</p>
+</div>
+</footer>
+<script>
     gsap.registerPlugin(ScrollTrigger);
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const desktop = window.innerWidth > 820;
 
-    // Hero headline word stagger
-    gsap.set('.hw', { yPercent:120, opacity:0 });
-    gsap.to('.hw', { yPercent:0, opacity:1, duration:1, ease:'power4.out', stagger:.06, delay:.15 });
-
-    // Generic reveals
-    gsap.utils.toArray('.reveal').forEach((el) => {
-      gsap.to(el, { opacity:1, y:0, duration:.9, ease:'power3.out', scrollTrigger:{ trigger:el, start:'top 90%' } });
-    });
-
-    // Counters
-    gsap.utils.toArray('[data-count]').forEach((el) => {
-      const t = +el.getAttribute('data-count'); const o = { v:0 };
-      ScrollTrigger.create({ trigger:el, start:'top 92%', once:true,
-        onEnter:() => gsap.to(o, { v:t, duration:1.6, ease:'power2.out', onUpdate:() => el.textContent = Math.round(o.v) }) });
-    });
-
-    // FAQ
+    // FAQ (always)
     document.querySelectorAll('.faq').forEach((it) => it.addEventListener('click', () => it.classList.toggle('open')));
 
-    // 3D tilt for cards (desktop)
-    function bindTilt(el, max){
-      el.addEventListener('mousemove', (e) => {
-        const r = el.getBoundingClientRect();
-        const px = (e.clientX - r.left) / r.width - .5;
-        const py = (e.clientY - r.top) / r.height - .5;
-        el.style.transform = `rotateY(${px*max}deg) rotateX(${-py*max}deg)`;
-      });
-      el.addEventListener('mouseleave', () => { el.style.transform = 'rotateY(0) rotateX(0)'; });
-    }
-    if (window.innerWidth > 820){
-      document.querySelectorAll('#cards .tilt, #how .tilt').forEach((c) => bindTilt(c, 10));
-      document.querySelectorAll('#showcase .tilt').forEach((c) => bindTilt(c, 5));
-    }
-
-    // Hero 3D follows mouse
-    const hero = document.getElementById('hero3d');
-    window.addEventListener('mousemove', (e) => {
-      if (window.innerWidth < 820 || !hero) return;
-      const x = (e.clientX / window.innerWidth - .5);
-      const y = (e.clientY / window.innerHeight - .5);
-      hero.style.transform = `rotateX(${14 - y*12}deg) rotateY(${-8 + x*16}deg)`;
-    });
-
-    // Parallax orbs + progress + nav
+    // Nav glass + progress bar + orb parallax (always)
     const nav = document.getElementById('nav'), progress = document.getElementById('progress');
     const orbs = document.querySelectorAll('.orb');
     window.addEventListener('scroll', () => {
@@ -486,7 +449,233 @@
       if (progress) progress.style.width = pct + '%';
       if (nav){ if (y > 20){ nav.style.background='rgba(6,8,15,.7)'; nav.style.backdropFilter='blur(16px)'; nav.style.borderBottom='1px solid rgba(255,255,255,.06)'; } else { nav.style.background='transparent'; nav.style.backdropFilter='none'; nav.style.borderBottom='none'; } }
       orbs.forEach((o,i) => { o.style.transform = `translateY(${y * (0.04 + i*0.02)}px)`; });
-    });
+    }, { passive:true });
+
+    if (reduceMotion){
+      gsap.set('.reveal, .hw, #cards > div', { opacity:1, y:0, x:0, clearProps:'filter' });
+    } else {
+
+      // ---------- Lenis: buttery smooth scroll ----------
+      let lenis = null;
+      if (typeof Lenis !== 'undefined'){
+        lenis = new Lenis({ lerp:.09, smoothWheel:true });
+        lenis.on('scroll', ScrollTrigger.update);
+        gsap.ticker.add((t) => lenis.raf(t * 1000));
+        gsap.ticker.lagSmoothing(0);
+        document.querySelectorAll('a[href^="#"]').forEach((a) => {
+          a.addEventListener('click', (e) => {
+            const id = a.getAttribute('href'); if (id.length < 2) return;
+            const el = document.querySelector(id); if (!el) return;
+            e.preventDefault(); lenis.scrollTo(el, { offset:-80, duration:1.2 });
+          });
+        });
+      }
+
+      // ---------- Hero headline: 3D word cascade with blur ----------
+      gsap.set('.hw', { yPercent:120, opacity:0, rotateX:-55, filter:'blur(10px)', transformOrigin:'50% 100%' });
+      gsap.to('.hw', { yPercent:0, opacity:1, rotateX:0, filter:'blur(0px)', duration:1.15, ease:'power4.out', stagger:.07, delay:.15 });
+
+      // ---------- Generic reveals (cards get their own 3D entrance) ----------
+      gsap.utils.toArray('.reveal').forEach((el) => {
+        if (el.closest('#cards')) return;
+        gsap.to(el, { opacity:1, y:0, duration:1, ease:'power3.out', scrollTrigger:{ trigger:el, start:'top 90%' } });
+      });
+
+      // ---------- Section headings: blur-up focus ----------
+      gsap.utils.toArray('section h2').forEach((h) => {
+        gsap.from(h, { filter:'blur(12px)', scale:.94, transformOrigin:'50% 100%', duration:1.1, ease:'power3.out',
+          scrollTrigger:{ trigger:h, start:'top 88%' } });
+      });
+
+      // ---------- Feature cards: staggered 3D flip-up ----------
+      gsap.set('#cards > div', { opacity:0, y:80, rotateX:-16, transformOrigin:'50% 0%' });
+      ScrollTrigger.batch('#cards > div', { start:'top 90%',
+        onEnter: (b) => gsap.to(b, { opacity:1, y:0, rotateX:0, duration:1, ease:'power3.out', stagger:.12 }) });
+
+      // ---------- Stats: elastic number pop + counters ----------
+      gsap.from('#stats .display', { scale:.3, opacity:0, duration:.9, ease:'back.out(2.2)', stagger:.1,
+        scrollTrigger:{ trigger:'#stats', start:'top 85%' } });
+      gsap.utils.toArray('[data-count]').forEach((el) => {
+        const t = +el.getAttribute('data-count'); const o = { v:0 };
+        ScrollTrigger.create({ trigger:el, start:'top 92%', once:true,
+          onEnter:() => gsap.to(o, { v:t, duration:1.6, ease:'power2.out', onUpdate:() => el.textContent = Math.round(o.v) }) });
+      });
+
+      // ---------- Value rows: cascade in from the right ----------
+      gsap.from('.value-rows > div', { x:70, opacity:0, duration:.8, ease:'power3.out', stagger:.09,
+        scrollTrigger:{ trigger:'.value-rows', start:'top 85%' } });
+
+      // ---------- HOW: numbers bounce in ----------
+      gsap.from('#how .pop .display', { scale:0, rotate:-25, duration:.8, ease:'back.out(2)', stagger:.15,
+        scrollTrigger:{ trigger:'#how', start:'top 80%' } });
+
+      // ---------- Desktop: scroll-scrub cinematics ----------
+      if (desktop){
+
+        // Hero dashboard tilts away into depth as you scroll past it
+        gsap.to('#heroScene', { rotateX:32, scale:.85, yPercent:10, opacity:.25, transformOrigin:'50% 0%', ease:'none',
+          scrollTrigger:{ trigger:'#heroScene', start:'top 30%', end:'bottom top', scrub:.6 } });
+
+        // Headline drifts up & fades while leaving
+        gsap.to('#headline', { yPercent:-35, opacity:.2, ease:'none',
+          scrollTrigger:{ trigger:'#hero', start:'top top', end:'40% top', scrub:.5 } });
+
+        // Demo video: cinematic rise out of a 3D tilt
+        gsap.fromTo('#demoCard', { rotateX:24, scale:.86, transformOrigin:'50% 0%' },
+          { rotateX:0, scale:1, ease:'none',
+            scrollTrigger:{ trigger:'#demo', start:'top 88%', end:'top 32%', scrub:.55 } });
+
+        // Showcase: opposite tilt + inner image parallax (depth)
+        gsap.fromTo('#showcaseCard', { rotateX:-20, scale:.88, transformOrigin:'50% 100%' },
+          { rotateX:0, scale:1, ease:'none',
+            scrollTrigger:{ trigger:'#showcase', start:'top 88%', end:'top 28%', scrub:.55 } });
+        gsap.fromTo('#showcaseCard picture img', { yPercent:-6, scale:1.12 }, { yPercent:0, scale:1, ease:'none',
+          scrollTrigger:{ trigger:'#showcase', start:'top 90%', end:'bottom 35%', scrub:.6 } });
+
+        // CTA zooms in as it arrives
+        gsap.from('#ctaBox', { scale:.9, ease:'none',
+          scrollTrigger:{ trigger:'#ctaBox', start:'top 95%', end:'top 45%', scrub:.5 } });
+
+        // Marquee skews with scroll velocity (speed feel)
+        const mqWrap = document.querySelector('.marquee-wrap');
+        if (mqWrap){
+          const skewSetter = gsap.quickSetter(mqWrap, 'skewX', 'deg');
+          const clampSkew = gsap.utils.clamp(-9, 9);
+          const proxy = { skew:0 };
+          ScrollTrigger.create({ onUpdate(self){
+            const skew = clampSkew(self.getVelocity() / -350);
+            if (Math.abs(skew) > Math.abs(proxy.skew)){
+              proxy.skew = skew;
+              gsap.to(proxy, { skew:0, duration:.9, ease:'power3', overwrite:true, onUpdate:() => skewSetter(proxy.skew) });
+            }
+          }});
+        }
+
+        // 3D tilt cards follow the mouse (GSAP-smoothed)
+        function bindTilt(el, max){
+          el.addEventListener('mousemove', (e) => {
+            const r = el.getBoundingClientRect();
+            const px = (e.clientX - r.left) / r.width - .5;
+            const py = (e.clientY - r.top) / r.height - .5;
+            gsap.to(el, { rotateY:px*max, rotateX:-py*max, duration:.4, ease:'power2.out', overwrite:'auto' });
+          });
+          el.addEventListener('mouseleave', () => gsap.to(el, { rotateY:0, rotateX:0, duration:.6, ease:'power3.out' }));
+        }
+        document.querySelectorAll('#cards .tilt, #how .tilt').forEach((c) => bindTilt(c, 10));
+
+        // Hero dashboard follows the mouse
+        const hero = document.getElementById('hero3d');
+        window.addEventListener('mousemove', (e) => {
+          if (!hero) return;
+          const x = (e.clientX / window.innerWidth - .5);
+          const y = (e.clientY / window.innerHeight - .5);
+          gsap.to(hero, { rotateX:14 - y*12, rotateY:-8 + x*16, duration:.5, ease:'power2.out' });
+        });
+
+        // ---------- Glowing custom cursor (dot + trailing ring) ----------
+        const dot = document.querySelector('.cursor-dot'), ring = document.querySelector('.cursor-ring');
+        if (dot && ring){
+          const dx = gsap.quickTo(dot, 'x', { duration:.08, ease:'power3' }),
+                dy = gsap.quickTo(dot, 'y', { duration:.08, ease:'power3' }),
+                rx = gsap.quickTo(ring, 'x', { duration:.45, ease:'power3' }),
+                ry = gsap.quickTo(ring, 'y', { duration:.45, ease:'power3' });
+          window.addEventListener('mousemove', (e) => {
+            dx(e.clientX - 4); dy(e.clientY - 4);
+            rx(e.clientX - 19); ry(e.clientY - 19);
+          });
+          document.querySelectorAll('a, button, .faq, .mq-pill').forEach((el) => {
+            el.addEventListener('mouseenter', () => ring.classList.add('hot'));
+            el.addEventListener('mouseleave', () => ring.classList.remove('hot'));
+          });
+        }
+
+        // ---------- Magnetic buttons (pull toward cursor) ----------
+        document.querySelectorAll('.btn').forEach((b) => {
+          b.addEventListener('mousemove', (e) => {
+            const r = b.getBoundingClientRect();
+            gsap.to(b, { x:(e.clientX - r.left - r.width/2)*.25, y:(e.clientY - r.top - r.height/2)*.35, duration:.4, ease:'power2.out' });
+          });
+          b.addEventListener('mouseleave', () => gsap.to(b, { x:0, y:0, duration:.7, ease:'elastic.out(1, .45)' }));
+        });
+
+        // ---------- Card spotlight follows cursor ----------
+        document.querySelectorAll('#cards > div, #how .tilt, .value-rows > div, .faq').forEach((c) => {
+          c.classList.add('spot');
+          c.addEventListener('mousemove', (e) => {
+            const r = c.getBoundingClientRect();
+            c.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
+            c.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
+          });
+        });
+
+        // ---------- Rotating conic glow borders ----------
+        document.querySelectorAll('#cards > div, #how .tilt').forEach((c) => c.classList.add('glow-border'));
+        document.querySelectorAll('#demoCard, #showcaseCard').forEach((c) => c.classList.add('glow-border', 'glow-on'));
+
+        // ---------- Side dot nav: live section tracking ----------
+        const dots = {};
+        document.querySelectorAll('#dotnav a').forEach((a) => dots[a.getAttribute('href').slice(1)] = a);
+        ['hero','features','demo','value','how','faq'].forEach((id) => {
+          const el = document.getElementById(id); if (!el) return;
+          ScrollTrigger.create({ trigger: el, start:'top 55%', end:'bottom 55%',
+            onToggle: (s) => { if (s.isActive){ Object.values(dots).forEach((d) => d.classList.remove('on')); dots[id] && dots[id].classList.add('on'); } } });
+        });
+
+        // ---------- Ambient mood shift: orbs re-tint per section ----------
+        const tint = (a,b,c2) => {
+          gsap.to('.orb.a', { backgroundColor:a, duration:1.4, overwrite:'auto' });
+          gsap.to('.orb.b', { backgroundColor:b, duration:1.4, overwrite:'auto' });
+          gsap.to('.orb.c', { backgroundColor:c2, duration:1.4, overwrite:'auto' });
+        };
+        [ { t:'#hero',     c:['#10b981','#8b5cf6','#22d3ee'] },
+          { t:'#demo',     c:['#22d3ee','#10b981','#8b5cf6'] },
+          { t:'#value',    c:['#8b5cf6','#22d3ee','#10b981'] },
+          { t:'#how',      c:['#0ea5e9','#10b981','#a78bfa'] },
+          { t:'#faq',      c:['#10b981','#8b5cf6','#22d3ee'] }
+        ].forEach((m) => {
+          ScrollTrigger.create({ trigger:m.t, start:'top 60%',
+            onEnter:() => tint(...m.c), onEnterBack:() => tint(...m.c) });
+        });
+
+        // ---------- Interactive particle constellation (mouse-reactive) ----------
+        const cv = document.getElementById('particles');
+        if (cv){
+          const ctx = cv.getContext('2d');
+          let W, H, P = [], mouse = { x:-9999, y:-9999 };
+          const N = 70, LINK = 120, REPEL = 130;
+          function resize(){ W = cv.width = innerWidth; H = cv.height = innerHeight; }
+          resize(); window.addEventListener('resize', resize);
+          for (let i = 0; i < N; i++) P.push({ x:Math.random()*innerWidth, y:Math.random()*innerHeight,
+            vx:(Math.random()-.5)*.35, vy:(Math.random()-.5)*.35, r:Math.random()*1.6+.6 });
+          window.addEventListener('mousemove', (e) => { mouse.x = e.clientX; mouse.y = e.clientY; });
+          window.addEventListener('mouseout', () => { mouse.x = -9999; mouse.y = -9999; });
+          (function tick(){
+            requestAnimationFrame(tick);
+            if (document.hidden) return;
+            ctx.clearRect(0, 0, W, H);
+            for (const p of P){
+              const mdx = p.x - mouse.x, mdy = p.y - mouse.y, md = Math.hypot(mdx, mdy);
+              if (md < REPEL && md > 0){ const f = (REPEL - md) / REPEL * .6; p.vx += mdx/md*f; p.vy += mdy/md*f; }
+              p.vx *= .96; p.vy *= .96;
+              if (Math.abs(p.vx) < .12) p.vx += (Math.random()-.5)*.04;
+              if (Math.abs(p.vy) < .12) p.vy += (Math.random()-.5)*.04;
+              p.x += p.vx; p.y += p.vy;
+              if (p.x < -20) p.x = W+20; if (p.x > W+20) p.x = -20;
+              if (p.y < -20) p.y = H+20; if (p.y > H+20) p.y = -20;
+              ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.283);
+              ctx.fillStyle = 'rgba(52,211,153,.55)'; ctx.fill();
+            }
+            for (let i = 0; i < N; i++) for (let j = i+1; j < N; j++){
+              const a = P[i], b = P[j], d = Math.hypot(a.x-b.x, a.y-b.y);
+              if (d < LINK){
+                ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y);
+                ctx.strokeStyle = `rgba(34,211,238,${(1 - d/LINK) * .14})`; ctx.lineWidth = 1; ctx.stroke();
+              }
+            }
+          })();
+        }
+      }
+    }
   </script>
 </body>
 </html>

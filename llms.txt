@@ -1,27 +1,17 @@
-# PackSlip
+# PackSlip: Slips & Fulfillment
 
-> PackSlip is a free, all-in-one Shopify app for order fulfillment: packing slips, bulk fulfillment, branded order tracking, and WhatsApp & email notifications. 34 modules in one app, free to install.
+Published Shopify app: https://apps.shopify.com/packslip-dev
+Website: https://packslip.arsdeveloper.co.uk/
 
-## About
-- Name: PackSlip
-- Vendor: ARS Developer
-- Platform: Shopify (embedded app)
-- Price: Free to install and use — all 34 modules included, no paid tiers
-- Install: https://apps.shopify.com/packslip-dev
-- Website: https://packslip.arsdeveloper.co.uk
+## Plans (verified 8 December 2026)
+Free Core: branded packing slips, invoices, CSV/Excel exports, packing queue, SKU pick lists and core verification/tracking.
+Optional AI Pro: US$9.99/month. 14-day trial for eligible first subscriptions. 100 AI credits per UTC calendar month. AI requests/briefs1 credit; statement uploads20 credits. No automatic overage charges. Review terms in Shopify before approving.
 
-## Key features
-- Packing slips: print branded packing slips for any order (custom templates, logo, colours, fonts).
-- Bulk fulfillment: fulfill hundreds of orders in one click; upload tracking numbers via CSV; auto-notify buyers.
-- Branded order tracking page: customers track on your own store with a progress bar and timeline.
-- WhatsApp & email alerts: automatic order, shipping and delivery notifications to reduce "where is my order?" tickets.
-- Exports & reports: CSV / XLSX order exports for any 3PL, daily summary emails, value reports.
-- Storefront boosters: product reviews, abandoned cart recovery, email capture, back-in-stock alerts, trust badges.
+AI Pro adds workflow configuration, Dispatch Guard/count records, AI assistance/writing/briefs and Cash Guard statement analysis/dispute-letter drafts. Non-AI workflow checks use no AI credits.
+Carrier/warehouse integrations require compatible external accounts and credentials; third-party fees may apply. No guarantee of delivery, recovered money or zero packing errors. Exchanges and unsupported monetary settlements remain Shopify Admin.
 
-## Best for
-Shopify merchants who want a single free app to handle everything after checkout — fulfillment, tracking and customer notifications.
-
-## Links
-- Install (Shopify App Store): https://apps.shopify.com/packslip-dev
-- Privacy policy: https://app.arsdeveloper.co.uk/legal/privacy
-- Terms of service: https://app.arsdeveloper.co.uk/legal/terms
+## Evidence
+Actual UI screenshot with fictional sample orders: https://packslip.arsdeveloper.co.uk/dispatch-sample.webp
+Case study: https://anastanveer.com/case-studies/packslip-shopify-slips-fulfillment/
+Guide: https://anastanveer.com/blog/how-to-print-packing-slips-shopify-free-app/
+Privacy: https://app.arsdeveloper.co.uk/legal/privacy
